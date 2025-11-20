@@ -1,0 +1,14 @@
+# Gunakan nama model yang sudah Anda 'pull' di Ollama
+FROM qwen3:8b
+
+# Parameter untuk output yang presisi dan konsisten
+PARAMETER temperature 0
+PARAMETER top_p 1
+# Paksa model berhenti setelah selesai, jangan "ngobrol"
+PARAMETER stop "<|im_end|>"
+PARAMETER stop "<|im_start|>"
+
+SYSTEM """
+PERINTAH MUTLAK:
+Anda diharuskan membuat data untuk siap digunakan continued pre-training
+"""

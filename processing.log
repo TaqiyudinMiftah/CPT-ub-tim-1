@@ -1,0 +1,640 @@
+2025-11-03 13:00:00 [INFO] [MainThread] - Total token usage (sebelum script ini): 0
+2025-11-03 13:00:00 [INFO] [MainThread] - =============================================
+2025-11-03 13:00:00 [INFO] [MainThread] - ====   Advanced Batch Cleaner Dimulai   ====
+2025-11-03 13:00:00 [INFO] [MainThread] - =============================================
+2025-11-03 13:00:00 [INFO] [MainThread] - API Key ditemukan dan dikonfigurasi.
+2025-11-03 13:00:00 [INFO] [MainThread] - Mencari file .txt di: F:\aitf\Tim-1\ub-tim-1\Cleaning Data\Raw Data\Data DTP\Komunikasi digital dan sosial
+2025-11-03 13:00:00 [INFO] [MainThread] - Ditemukan 203 file .txt untuk diproses.
+2025-11-03 13:00:00 [INFO] [MainThread] - Rate limit diatur ke 5 file per 60.0 detik.
+2025-11-03 13:00:00 [INFO] [MainThread] - --- Memulai Chunk 1/41 (memproses 5 file) ---
+2025-11-03 13:00:00 [INFO] [CleanerThread_0] - Mulai memproses: 0893081d04abfa2f7d89b3e1cddab1f486ce.txt
+2025-11-03 13:00:00 [INFO] [CleanerThread_1] - Mulai memproses: 15.KOMUNIKASI_20PEMBELAJARAN_20DI_20ERA_20DIGITAL.txt
+2025-11-03 13:00:00 [INFO] [CleanerThread_2] - Mulai memproses: 1c593da19e33bad41e196c374bfa1e48d886.txt
+2025-11-03 13:00:00 [INFO] [CleanerThread_3] - Mulai memproses: 214_20240930100349_BAB_202_KONSEP_20DASAR_20KOMUNIKASI_20DIGITAL.txt
+2025-11-03 13:00:00 [INFO] [CleanerThread_4] - Mulai memproses: 214_20240930100349_BAB_202_KONSEP_20DASAR_20KOMUNIKASI_20DIGITAL_1.txt
+2025-11-03 13:00:25 [INFO] [CleanerThread_4] - ✅ SUKSES: 214_20240930100349_BAB_202_KONSEP_20DASAR_20KOMUNIKASI_20DIGITAL_1.txt (Tokens: 7981)
+2025-11-03 13:00:35 [INFO] [CleanerThread_3] - ✅ SUKSES: 214_20240930100349_BAB_202_KONSEP_20DASAR_20KOMUNIKASI_20DIGITAL.txt (Tokens: 10415)
+2025-11-03 13:00:35 [INFO] [CleanerThread_2] - ✅ SUKSES: 1c593da19e33bad41e196c374bfa1e48d886.txt (Tokens: 16247)
+2025-11-03 13:01:07 [INFO] [CleanerThread_0] - ✅ SUKSES: 0893081d04abfa2f7d89b3e1cddab1f486ce.txt (Tokens: 23237)
+2025-11-03 13:03:51 [ERROR] [CleanerThread_1] - Error umum saat memanggil AI: Invalid operation: The `response.text` quick accessor requires the response to contain a valid `Part`, but none were returned. The candidate's [finish_reason](https://ai.google.dev/api/generate-content#finishreason) is 2.
+2025-11-03 13:03:51 [ERROR] [CleanerThread_1] - ❌ GAGAL: 15.KOMUNIKASI_20PEMBELAJARAN_20DI_20ERA_20DIGITAL.txt | Alasan: UNKNOWN_ERROR: Invalid operation: The `response.text` quick accessor requires the response to contain a valid `Part`, but none were returned. The candidate's [finish_reason](https://ai.google.dev/api/generate-content#finishreason) is 2.
+2025-11-03 13:03:51 [INFO] [MainThread] - --- Chunk selesai dalam 230.99 detik ---
+2025-11-03 13:03:51 [INFO] [MainThread] - Rate limit: Tidur selama 60.0 detik...
+2025-11-03 13:04:51 [INFO] [MainThread] - --- Memulai Chunk 2/41 (memproses 5 file) ---
+2025-11-03 13:04:51 [INFO] [CleanerThread_4] - Mulai memproses: 214_20241009060837_Komunikasi_20Digital_203_Bentuk_20Platform_20Digital.txt
+2025-11-03 13:04:51 [INFO] [CleanerThread_2] - Mulai memproses: 214_20241009060837_Komunikasi_20Digital_203_Bentuk_20Platform_20Digital_1.txt
+2025-11-03 13:04:51 [INFO] [CleanerThread_1] - Mulai memproses: 218039-dampak-perkembangan-teknologi-komunikasi.txt
+2025-11-03 13:04:51 [INFO] [CleanerThread_3] - Mulai memproses: 23._20AMANULLAH-22-37.txt
+2025-11-03 13:04:51 [INFO] [CleanerThread_0] - Mulai memproses: 243161-pola-komunikasi-sosial-pada-masyarakat-p-c521a621.txt
+2025-11-03 13:05:14 [INFO] [CleanerThread_4] - ✅ SUKSES: 214_20241009060837_Komunikasi_20Digital_203_Bentuk_20Platform_20Digital.txt (Tokens: 6949)
+2025-11-03 13:05:15 [INFO] [CleanerThread_1] - ✅ SUKSES: 218039-dampak-perkembangan-teknologi-komunikasi.txt (Tokens: 7929)
+2025-11-03 13:05:27 [INFO] [CleanerThread_2] - ✅ SUKSES: 214_20241009060837_Komunikasi_20Digital_203_Bentuk_20Platform_20Digital_1.txt (Tokens: 9669)
+2025-11-03 13:05:42 [INFO] [CleanerThread_3] - ✅ SUKSES: 23._20AMANULLAH-22-37.txt (Tokens: 18921)
+2025-11-03 13:06:18 [INFO] [CleanerThread_0] - ✅ SUKSES: 243161-pola-komunikasi-sosial-pada-masyarakat-p-c521a621.txt (Tokens: 30368)
+2025-11-03 13:06:18 [INFO] [MainThread] - --- Chunk selesai dalam 86.52 detik ---
+2025-11-03 13:06:18 [INFO] [MainThread] - Rate limit: Tidur selama 60.0 detik...
+2025-11-03 13:10:32 [INFO] [MainThread] - =============================================
+2025-11-03 13:10:32 [INFO] [MainThread] - ====   Advanced Batch Cleaner (v7-Resume) Dimulai   ====
+2025-11-03 13:10:32 [INFO] [MainThread] - Total token usage (sebelum script ini): 131716
+2025-11-03 13:10:32 [INFO] [MainThread] - API Key ditemukan dan dikonfigurasi.
+2025-11-03 13:10:32 [INFO] [MainThread] - Ditemukan 9 file yang sudah diproses sebelumnya di 'cleaned_files.log'.
+2025-11-03 13:10:32 [INFO] [MainThread] - Memindai file .txt di: F:\aitf\Tim-1\ub-tim-1\Cleaning Data\Raw Data\Data DTP\Komunikasi digital dan sosial
+2025-11-03 13:10:32 [INFO] [MainThread] - Dilewati (sudah diproses): 0893081d04abfa2f7d89b3e1cddab1f486ce.txt
+2025-11-03 13:10:32 [INFO] [MainThread] - Dilewati (sudah diproses): 1c593da19e33bad41e196c374bfa1e48d886.txt
+2025-11-03 13:10:32 [INFO] [MainThread] - Dilewati (sudah diproses): 214_20240930100349_BAB_202_KONSEP_20DASAR_20KOMUNIKASI_20DIGITAL.txt
+2025-11-03 13:10:32 [INFO] [MainThread] - Dilewati (sudah diproses): 214_20240930100349_BAB_202_KONSEP_20DASAR_20KOMUNIKASI_20DIGITAL_1.txt
+2025-11-03 13:10:32 [INFO] [MainThread] - Dilewati (sudah diproses): 214_20241009060837_Komunikasi_20Digital_203_Bentuk_20Platform_20Digital.txt
+2025-11-03 13:10:32 [INFO] [MainThread] - Dilewati (sudah diproses): 214_20241009060837_Komunikasi_20Digital_203_Bentuk_20Platform_20Digital_1.txt
+2025-11-03 13:10:32 [INFO] [MainThread] - Dilewati (sudah diproses): 218039-dampak-perkembangan-teknologi-komunikasi.txt
+2025-11-03 13:10:32 [INFO] [MainThread] - Dilewati (sudah diproses): 23._20AMANULLAH-22-37.txt
+2025-11-03 13:10:32 [INFO] [MainThread] - Dilewati (sudah diproses): 243161-pola-komunikasi-sosial-pada-masyarakat-p-c521a621.txt
+2025-11-03 13:10:32 [INFO] [MainThread] - Ditemukan 203 total file, 194 file BARU untuk diproses.
+2025-11-03 13:10:32 [INFO] [MainThread] - Rate limit diatur ke 5 file per 60.0 detik.
+2025-11-03 13:10:32 [INFO] [MainThread] - --- Memulai Chunk 1/39 (memproses 5 file) ---
+2025-11-03 13:10:32 [INFO] [CleanerThread_0] - Mulai memproses: 15.KOMUNIKASI_20PEMBELAJARAN_20DI_20ERA_20DIGITAL.txt
+2025-11-03 13:10:32 [INFO] [CleanerThread_1] - Mulai memproses: 243161-pola-komunikasi-sosial-pada-masyarakat-p-c521a621_1.txt
+2025-11-03 13:10:32 [INFO] [CleanerThread_2] - Mulai memproses: 2c801091b5391893d6897559dd3950dfe319.txt
+2025-11-03 13:10:32 [INFO] [CleanerThread_3] - Mulai memproses: 423848-none-efff5896.txt
+2025-11-03 13:10:32 [INFO] [CleanerThread_4] - Mulai memproses: 439613-none-8ffdcbf8.txt
+2025-11-03 13:11:56 [INFO] [CleanerThread_3] - ✅ SUKSES: 423848-none-efff5896.txt (Tokens: 34464)
+2025-11-03 13:12:08 [INFO] [CleanerThread_4] - ✅ SUKSES: 439613-none-8ffdcbf8.txt (Tokens: 36252)
+2025-11-03 13:12:12 [INFO] [CleanerThread_2] - ✅ SUKSES: 2c801091b5391893d6897559dd3950dfe319.txt (Tokens: 33808)
+2025-11-03 13:12:17 [INFO] [CleanerThread_1] - ✅ SUKSES: 243161-pola-komunikasi-sosial-pada-masyarakat-p-c521a621_1.txt (Tokens: 35123)
+2025-11-03 13:14:09 [ERROR] [CleanerThread_0] - Error umum saat memanggil AI: Invalid operation: The `response.text` quick accessor requires the response to contain a valid `Part`, but none were returned. The candidate's [finish_reason](https://ai.google.dev/api/generate-content#finishreason) is 2.
+2025-11-03 13:14:09 [ERROR] [CleanerThread_0] - ❌ GAGAL: 15.KOMUNIKASI_20PEMBELAJARAN_20DI_20ERA_20DIGITAL.txt | Alasan: UNKNOWN_ERROR: Invalid operation: The `response.text` quick accessor requires the response to contain a valid `Part`, but none were returned. The candidate's [finish_reason](https://ai.google.dev/api/generate-content#finishreason) is 2.
+2025-11-03 13:14:32 [INFO] [MainThread] - =============================================
+2025-11-03 13:14:32 [INFO] [MainThread] - ====   Advanced Batch Cleaner (v7-Resume) Dimulai   ====
+2025-11-03 13:14:32 [INFO] [MainThread] - Total token usage (sebelum script ini): 271363
+2025-11-03 13:14:32 [INFO] [MainThread] - API Key ditemukan dan dikonfigurasi.
+2025-11-03 13:14:32 [INFO] [MainThread] - Ditemukan 13 file yang sudah diproses sebelumnya di 'cleaned_files.log'.
+2025-11-03 13:14:32 [INFO] [MainThread] - Memindai file .txt di: F:\aitf\Tim-1\ub-tim-1\Cleaning Data\Raw Data\Data DTP\Komunikasi digital dan sosial
+2025-11-03 13:14:32 [INFO] [MainThread] - Dilewati (sudah diproses): 0893081d04abfa2f7d89b3e1cddab1f486ce.txt
+2025-11-03 13:14:32 [INFO] [MainThread] - Dilewati (sudah diproses): 1c593da19e33bad41e196c374bfa1e48d886.txt
+2025-11-03 13:14:32 [INFO] [MainThread] - Dilewati (sudah diproses): 214_20240930100349_BAB_202_KONSEP_20DASAR_20KOMUNIKASI_20DIGITAL.txt
+2025-11-03 13:14:32 [INFO] [MainThread] - Dilewati (sudah diproses): 214_20240930100349_BAB_202_KONSEP_20DASAR_20KOMUNIKASI_20DIGITAL_1.txt
+2025-11-03 13:14:32 [INFO] [MainThread] - Dilewati (sudah diproses): 214_20241009060837_Komunikasi_20Digital_203_Bentuk_20Platform_20Digital.txt
+2025-11-03 13:14:32 [INFO] [MainThread] - Dilewati (sudah diproses): 214_20241009060837_Komunikasi_20Digital_203_Bentuk_20Platform_20Digital_1.txt
+2025-11-03 13:14:32 [INFO] [MainThread] - Dilewati (sudah diproses): 218039-dampak-perkembangan-teknologi-komunikasi.txt
+2025-11-03 13:14:32 [INFO] [MainThread] - Dilewati (sudah diproses): 23._20AMANULLAH-22-37.txt
+2025-11-03 13:14:32 [INFO] [MainThread] - Dilewati (sudah diproses): 243161-pola-komunikasi-sosial-pada-masyarakat-p-c521a621.txt
+2025-11-03 13:14:32 [INFO] [MainThread] - Dilewati (sudah diproses): 243161-pola-komunikasi-sosial-pada-masyarakat-p-c521a621_1.txt
+2025-11-03 13:14:32 [INFO] [MainThread] - Dilewati (sudah diproses): 2c801091b5391893d6897559dd3950dfe319.txt
+2025-11-03 13:14:32 [INFO] [MainThread] - Dilewati (sudah diproses): 423848-none-efff5896.txt
+2025-11-03 13:14:32 [INFO] [MainThread] - Dilewati (sudah diproses): 439613-none-8ffdcbf8.txt
+2025-11-03 13:14:32 [INFO] [MainThread] - Ditemukan 203 total file, 190 file BARU untuk diproses.
+2025-11-03 13:14:32 [INFO] [MainThread] - Rate limit diatur ke 10 file per 10.0 detik.
+2025-11-03 13:14:32 [INFO] [MainThread] - --- Memulai Chunk 1/19 (memproses 10 file) ---
+2025-11-03 13:14:32 [INFO] [CleanerThread_0] - Mulai memproses: 15.KOMUNIKASI_20PEMBELAJARAN_20DI_20ERA_20DIGITAL.txt
+2025-11-03 13:14:32 [INFO] [CleanerThread_1] - Mulai memproses: 477183-pengaruh-media-sosial-terhadap-anak-dan-1ee958ba.txt
+2025-11-03 13:14:32 [INFO] [CleanerThread_2] - Mulai memproses: 77415-ID-perkembangan-teknologi-komunikasi-dan-in.txt
+2025-11-03 13:14:32 [INFO] [CleanerThread_3] - Mulai memproses: 933502316_20bab2.txt
+2025-11-03 13:14:32 [INFO] [CleanerThread_4] - Mulai memproses: 933502316_20bab2_1.txt
+2025-11-03 13:14:32 [INFO] [CleanerThread_5] - Mulai memproses: 933515618_bab2.txt
+2025-11-03 13:14:32 [INFO] [CleanerThread_6] - Mulai memproses: 933515618_bab2_1.txt
+2025-11-03 13:14:32 [INFO] [CleanerThread_7] - Mulai memproses: Augusto_20Mariano_20Paulistanto_ABSTRAK.txt
+2025-11-03 13:14:32 [INFO] [CleanerThread_8] - Mulai memproses: Augusto_20Mariano_20Paulistanto_ABSTRAK_1.txt
+2025-11-03 13:14:32 [INFO] [CleanerThread_9] - Mulai memproses: BAB_201.txt
+2025-11-03 13:14:48 [INFO] [CleanerThread_7] - ✅ SUKSES: Augusto_20Mariano_20Paulistanto_ABSTRAK.txt (Tokens: 5480)
+2025-11-03 13:14:58 [INFO] [CleanerThread_8] - ✅ SUKSES: Augusto_20Mariano_20Paulistanto_ABSTRAK_1.txt (Tokens: 7619)
+2025-11-03 13:15:10 [INFO] [CleanerThread_4] - ✅ SUKSES: 933502316_20bab2_1.txt (Tokens: 20523)
+2025-11-03 13:15:12 [INFO] [CleanerThread_3] - ✅ SUKSES: 933502316_20bab2.txt (Tokens: 20533)
+2025-11-03 13:15:29 [INFO] [CleanerThread_9] - ✅ SUKSES: BAB_201.txt (Tokens: 30969)
+2025-11-03 13:15:56 [INFO] [CleanerThread_2] - ✅ SUKSES: 77415-ID-perkembangan-teknologi-komunikasi-dan-in.txt (Tokens: 28255)
+2025-11-03 13:16:19 [INFO] [CleanerThread_6] - ✅ SUKSES: 933515618_bab2_1.txt (Tokens: 37237)
+2025-11-03 13:16:40 [INFO] [CleanerThread_5] - ✅ SUKSES: 933515618_bab2.txt (Tokens: 42141)
+2025-11-03 13:17:01 [INFO] [CleanerThread_1] - ✅ SUKSES: 477183-pengaruh-media-sosial-terhadap-anak-dan-1ee958ba.txt (Tokens: 19714)
+2025-11-03 13:18:57 [INFO] [CleanerThread_0] - ✅ SUKSES: 15.KOMUNIKASI_20PEMBELAJARAN_20DI_20ERA_20DIGITAL.txt (Tokens: 277002)
+2025-11-03 13:18:57 [INFO] [MainThread] - --- Chunk selesai dalam 264.83 detik ---
+2025-11-03 13:18:57 [INFO] [MainThread] - Rate limit: Tidur selama 10.0 detik...
+2025-11-03 13:19:07 [INFO] [MainThread] - --- Memulai Chunk 2/19 (memproses 10 file) ---
+2025-11-03 13:19:07 [INFO] [CleanerThread_7] - Mulai memproses: Bab_202.txt
+2025-11-03 13:19:07 [INFO] [CleanerThread_4] - Mulai memproses: Bab_202_1.txt
+2025-11-03 13:19:07 [INFO] [CleanerThread_9] - Mulai memproses: BAB_20II.txt
+2025-11-03 13:19:07 [INFO] [CleanerThread_6] - Mulai memproses: BAB_20II_1.txt
+2025-11-03 13:19:07 [INFO] [CleanerThread_1] - Mulai memproses: BAB_20II_2.txt
+2025-11-03 13:19:07 [INFO] [CleanerThread_8] - Mulai memproses: BAHAN_20AJAR_20KOMSOS_20_28VILYA_20DWI_20AGUSTINI_29.txt
+2025-11-03 13:19:07 [INFO] [CleanerThread_2] - Mulai memproses: Buku_204_20Komunikasi_20Digital_20dan_20Dinamika_20Budaya_compressed.txt
+2025-11-03 13:19:07 [INFO] [CleanerThread_0] - Mulai memproses: Buku_204_20_20Komunikasi_20Digital_20dan_20Dinamika_20Budaya_20_281_29.txt
+2025-11-03 13:19:07 [INFO] [CleanerThread_5] - Mulai memproses: BUKU_20GLOBALISASI_20DAN_20LOKALITAS_20UNTUK_20DICETAK_20_KE_20LPPM_20.txt
+2025-11-03 13:19:07 [INFO] [CleanerThread_3] - Mulai memproses: Buku_20Komunikasi_20Digital.txt
+2025-11-03 13:19:27 [INFO] [CleanerThread_9] - ✅ SUKSES: BAB_20II.txt (Tokens: 10883)
+2025-11-03 13:19:29 [INFO] [CleanerThread_4] - ✅ SUKSES: Bab_202_1.txt (Tokens: 17934)
+2025-11-03 13:19:32 [INFO] [CleanerThread_1] - ✅ SUKSES: BAB_20II_2.txt (Tokens: 10898)
+2025-11-03 13:20:13 [INFO] [CleanerThread_6] - ✅ SUKSES: BAB_20II_1.txt (Tokens: 24380)
+2025-11-03 13:20:19 [INFO] [CleanerThread_7] - ✅ SUKSES: Bab_202.txt (Tokens: 29765)
+2025-11-03 13:20:53 [INFO] [CleanerThread_5] - ✅ SUKSES: BUKU_20GLOBALISASI_20DAN_20LOKALITAS_20UNTUK_20DICETAK_20_KE_20LPPM_20.txt (Tokens: 48658)
+2025-11-03 13:21:00 [INFO] [CleanerThread_8] - ✅ SUKSES: BAHAN_20AJAR_20KOMSOS_20_28VILYA_20DWI_20AGUSTINI_29.txt (Tokens: 22862)
+2025-11-03 13:22:32 [INFO] [CleanerThread_2] - ✅ SUKSES: Buku_204_20Komunikasi_20Digital_20dan_20Dinamika_20Budaya_compressed.txt (Tokens: 136871)
+2025-11-03 13:25:14 [INFO] [CleanerThread_0] - ✅ SUKSES: Buku_204_20_20Komunikasi_20Digital_20dan_20Dinamika_20Budaya_20_281_29.txt (Tokens: 148003)
+2025-11-03 13:26:50 [INFO] [CleanerThread_3] - ✅ SUKSES: Buku_20Komunikasi_20Digital.txt (Tokens: 125778)
+2025-11-03 13:26:50 [INFO] [MainThread] - --- Chunk selesai dalam 463.21 detik ---
+2025-11-03 13:26:50 [INFO] [MainThread] - Rate limit: Tidur selama 10.0 detik...
+2025-11-03 13:27:00 [INFO] [MainThread] - --- Memulai Chunk 3/19 (memproses 10 file) ---
+2025-11-03 13:27:00 [INFO] [CleanerThread_9] - Mulai memproses: Buku_20Komunikasi_20Digital_1.txt
+2025-11-03 13:27:00 [INFO] [CleanerThread_1] - Mulai memproses: COVER.txt
+2025-11-03 13:27:00 [INFO] [CleanerThread_7] - Mulai memproses: COVER_1.txt
+2025-11-03 13:27:00 [INFO] [CleanerThread_8] - Mulai memproses: d62e7edc5c593101cdd0fc59c1ab2f093d24.txt
+2025-11-03 13:27:00 [INFO] [CleanerThread_0] - Mulai memproses: d62e7edc5c593101cdd0fc59c1ab2f093d24_1.txt
+2025-11-03 13:27:00 [INFO] [CleanerThread_4] - Mulai memproses: DEVA_20NURFAJRIN_11210520000031_20_28SKRIPSI_20FULL_29.txt
+2025-11-03 13:27:00 [INFO] [CleanerThread_5] - Mulai memproses: DEVA_20NURFAJRIN_11210520000031_20_28SKRIPSI_20FULL_29_1.txt
+2025-11-03 13:27:00 [INFO] [CleanerThread_3] - Mulai memproses: Digitalisasi_20Komunikasi_20_20Dinamika_20Teori_20dan_20Transformasi_20di_20Era_20Digital.txt
+2025-11-03 13:27:00 [INFO] [CleanerThread_2] - Mulai memproses: E-Book_20-_20Transformasi_20Teknologi_20Komunikasi.txt
+2025-11-03 13:27:00 [INFO] [CleanerThread_6] - Mulai memproses: E022181006_tesis__20_20_201-2.txt
+2025-11-03 13:27:42 [INFO] [CleanerThread_1] - ✅ SUKSES: COVER.txt (Tokens: 14155)
+2025-11-03 13:27:46 [INFO] [CleanerThread_7] - ✅ SUKSES: COVER_1.txt (Tokens: 15162)
+2025-11-03 13:28:03 [INFO] [CleanerThread_0] - ✅ SUKSES: d62e7edc5c593101cdd0fc59c1ab2f093d24_1.txt (Tokens: 28851)
+2025-11-03 13:28:23 [INFO] [CleanerThread_6] - ✅ SUKSES: E022181006_tesis__20_20_201-2.txt (Tokens: 41962)
+2025-11-03 13:29:07 [INFO] [CleanerThread_8] - ✅ SUKSES: d62e7edc5c593101cdd0fc59c1ab2f093d24.txt (Tokens: 32396)
+2025-11-03 13:29:27 [INFO] [CleanerThread_3] - ✅ SUKSES: Digitalisasi_20Komunikasi_20_20Dinamika_20Teori_20dan_20Transformasi_20di_20Era_20Digital.txt (Tokens: 29247)
+2025-11-03 13:30:43 [INFO] [CleanerThread_9] - ✅ SUKSES: Buku_20Komunikasi_20Digital_1.txt (Tokens: 124100)
+2025-11-03 13:31:41 [ERROR] [CleanerThread_2] - Error umum saat memanggil AI: Invalid operation: The `response.text` quick accessor requires the response to contain a valid `Part`, but none were returned. The candidate's [finish_reason](https://ai.google.dev/api/generate-content#finishreason) is 2.
+2025-11-03 13:31:41 [ERROR] [CleanerThread_2] - ❌ GAGAL: E-Book_20-_20Transformasi_20Teknologi_20Komunikasi.txt | Alasan: UNKNOWN_ERROR: Invalid operation: The `response.text` quick accessor requires the response to contain a valid `Part`, but none were returned. The candidate's [finish_reason](https://ai.google.dev/api/generate-content#finishreason) is 2.
+2025-11-03 13:35:33 [INFO] [CleanerThread_4] - ✅ SUKSES: DEVA_20NURFAJRIN_11210520000031_20_28SKRIPSI_20FULL_29.txt (Tokens: 99270)
+2025-11-03 13:35:45 [INFO] [CleanerThread_5] - ✅ SUKSES: DEVA_20NURFAJRIN_11210520000031_20_28SKRIPSI_20FULL_29_1.txt (Tokens: 113947)
+2025-11-03 13:35:45 [INFO] [MainThread] - --- Chunk selesai dalam 525.20 detik ---
+2025-11-03 13:35:45 [INFO] [MainThread] - Rate limit: Tidur selama 10.0 detik...
+2025-11-03 13:36:31 [INFO] [MainThread] - =============================================
+2025-11-03 13:36:31 [INFO] [MainThread] - ====   Advanced Batch Cleaner (v7-Resume) Dimulai   ====
+2025-11-03 13:36:31 [INFO] [MainThread] - Total token usage (sebelum script ini): 1835958
+2025-11-03 13:36:31 [INFO] [MainThread] - API Key ditemukan dan dikonfigurasi.
+2025-11-03 13:36:31 [INFO] [MainThread] - Ditemukan 42 file yang sudah diproses sebelumnya di 'cleaned_files.log'.
+2025-11-03 13:36:31 [INFO] [MainThread] - Memindai file .txt di: F:\aitf\Tim-1\ub-tim-1\Cleaning Data\Raw Data\Data DTP\Komunikasi digital dan sosial
+2025-11-03 13:36:31 [INFO] [MainThread] - Dilewati (sudah diproses): 0893081d04abfa2f7d89b3e1cddab1f486ce.txt
+2025-11-03 13:36:31 [INFO] [MainThread] - Dilewati (sudah diproses): 15.KOMUNIKASI_20PEMBELAJARAN_20DI_20ERA_20DIGITAL.txt
+2025-11-03 13:36:31 [INFO] [MainThread] - Dilewati (sudah diproses): 1c593da19e33bad41e196c374bfa1e48d886.txt
+2025-11-03 13:36:31 [INFO] [MainThread] - Dilewati (sudah diproses): 214_20240930100349_BAB_202_KONSEP_20DASAR_20KOMUNIKASI_20DIGITAL.txt
+2025-11-03 13:36:31 [INFO] [MainThread] - Dilewati (sudah diproses): 214_20240930100349_BAB_202_KONSEP_20DASAR_20KOMUNIKASI_20DIGITAL_1.txt
+2025-11-03 13:36:31 [INFO] [MainThread] - Dilewati (sudah diproses): 214_20241009060837_Komunikasi_20Digital_203_Bentuk_20Platform_20Digital.txt
+2025-11-03 13:36:31 [INFO] [MainThread] - Dilewati (sudah diproses): 214_20241009060837_Komunikasi_20Digital_203_Bentuk_20Platform_20Digital_1.txt
+2025-11-03 13:36:31 [INFO] [MainThread] - Dilewati (sudah diproses): 218039-dampak-perkembangan-teknologi-komunikasi.txt
+2025-11-03 13:36:31 [INFO] [MainThread] - Dilewati (sudah diproses): 23._20AMANULLAH-22-37.txt
+2025-11-03 13:36:31 [INFO] [MainThread] - Dilewati (sudah diproses): 243161-pola-komunikasi-sosial-pada-masyarakat-p-c521a621.txt
+2025-11-03 13:36:31 [INFO] [MainThread] - Dilewati (sudah diproses): 243161-pola-komunikasi-sosial-pada-masyarakat-p-c521a621_1.txt
+2025-11-03 13:36:31 [INFO] [MainThread] - Dilewati (sudah diproses): 2c801091b5391893d6897559dd3950dfe319.txt
+2025-11-03 13:36:31 [INFO] [MainThread] - Dilewati (sudah diproses): 423848-none-efff5896.txt
+2025-11-03 13:36:31 [INFO] [MainThread] - Dilewati (sudah diproses): 439613-none-8ffdcbf8.txt
+2025-11-03 13:36:31 [INFO] [MainThread] - Dilewati (sudah diproses): 477183-pengaruh-media-sosial-terhadap-anak-dan-1ee958ba.txt
+2025-11-03 13:36:31 [INFO] [MainThread] - Dilewati (sudah diproses): 77415-ID-perkembangan-teknologi-komunikasi-dan-in.txt
+2025-11-03 13:36:31 [INFO] [MainThread] - Dilewati (sudah diproses): 933502316_20bab2.txt
+2025-11-03 13:36:31 [INFO] [MainThread] - Dilewati (sudah diproses): 933502316_20bab2_1.txt
+2025-11-03 13:36:31 [INFO] [MainThread] - Dilewati (sudah diproses): 933515618_bab2.txt
+2025-11-03 13:36:31 [INFO] [MainThread] - Dilewati (sudah diproses): 933515618_bab2_1.txt
+2025-11-03 13:36:31 [INFO] [MainThread] - Dilewati (sudah diproses): Augusto_20Mariano_20Paulistanto_ABSTRAK.txt
+2025-11-03 13:36:31 [INFO] [MainThread] - Dilewati (sudah diproses): Augusto_20Mariano_20Paulistanto_ABSTRAK_1.txt
+2025-11-03 13:36:31 [INFO] [MainThread] - Dilewati (sudah diproses): BAB_201.txt
+2025-11-03 13:36:31 [INFO] [MainThread] - Dilewati (sudah diproses): Bab_202.txt
+2025-11-03 13:36:31 [INFO] [MainThread] - Dilewati (sudah diproses): Bab_202_1.txt
+2025-11-03 13:36:31 [INFO] [MainThread] - Dilewati (sudah diproses): BAB_20II.txt
+2025-11-03 13:36:31 [INFO] [MainThread] - Dilewati (sudah diproses): BAB_20II_1.txt
+2025-11-03 13:36:31 [INFO] [MainThread] - Dilewati (sudah diproses): BAB_20II_2.txt
+2025-11-03 13:36:31 [INFO] [MainThread] - Dilewati (sudah diproses): BAHAN_20AJAR_20KOMSOS_20_28VILYA_20DWI_20AGUSTINI_29.txt
+2025-11-03 13:36:31 [INFO] [MainThread] - Dilewati (sudah diproses): Buku_204_20Komunikasi_20Digital_20dan_20Dinamika_20Budaya_compressed.txt
+2025-11-03 13:36:31 [INFO] [MainThread] - Dilewati (sudah diproses): Buku_204_20_20Komunikasi_20Digital_20dan_20Dinamika_20Budaya_20_281_29.txt
+2025-11-03 13:36:31 [INFO] [MainThread] - Dilewati (sudah diproses): BUKU_20GLOBALISASI_20DAN_20LOKALITAS_20UNTUK_20DICETAK_20_KE_20LPPM_20.txt
+2025-11-03 13:36:31 [INFO] [MainThread] - Dilewati (sudah diproses): Buku_20Komunikasi_20Digital.txt
+2025-11-03 13:36:31 [INFO] [MainThread] - Dilewati (sudah diproses): Buku_20Komunikasi_20Digital_1.txt
+2025-11-03 13:36:31 [INFO] [MainThread] - Dilewati (sudah diproses): COVER.txt
+2025-11-03 13:36:31 [INFO] [MainThread] - Dilewati (sudah diproses): COVER_1.txt
+2025-11-03 13:36:31 [INFO] [MainThread] - Dilewati (sudah diproses): d62e7edc5c593101cdd0fc59c1ab2f093d24.txt
+2025-11-03 13:36:31 [INFO] [MainThread] - Dilewati (sudah diproses): d62e7edc5c593101cdd0fc59c1ab2f093d24_1.txt
+2025-11-03 13:36:31 [INFO] [MainThread] - Dilewati (sudah diproses): DEVA_20NURFAJRIN_11210520000031_20_28SKRIPSI_20FULL_29.txt
+2025-11-03 13:36:31 [INFO] [MainThread] - Dilewati (sudah diproses): DEVA_20NURFAJRIN_11210520000031_20_28SKRIPSI_20FULL_29_1.txt
+2025-11-03 13:36:31 [INFO] [MainThread] - Dilewati (sudah diproses): Digitalisasi_20Komunikasi_20_20Dinamika_20Teori_20dan_20Transformasi_20di_20Era_20Digital.txt
+2025-11-03 13:36:31 [INFO] [MainThread] - Dilewati (sudah diproses): E022181006_tesis__20_20_201-2.txt
+2025-11-03 13:36:31 [INFO] [MainThread] - Ditemukan 203 total file, 161 file BARU untuk diproses.
+2025-11-03 13:36:31 [INFO] [MainThread] - Rate limit diatur ke 40 file per 10.0 detik.
+2025-11-03 13:36:31 [INFO] [MainThread] - --- Memulai Chunk 1/5 (memproses 40 file) ---
+2025-11-03 13:36:31 [INFO] [CleanerThread_0] - Mulai memproses: E-Book_20-_20Transformasi_20Teknologi_20Komunikasi.txt
+2025-11-03 13:36:31 [INFO] [CleanerThread_1] - Mulai memproses: E022212006_tesis_28-02-2024_20bab1-2.txt
+2025-11-03 13:36:31 [INFO] [CleanerThread_2] - Mulai memproses: E022212006_tesis_28-02-2024_20bab1-2_1.txt
+2025-11-03 13:36:31 [INFO] [CleanerThread_3] - Mulai memproses: EE185231.txt
+2025-11-03 13:36:31 [INFO] [CleanerThread_4] - Mulai memproses: EE185231_1.txt
+2025-11-03 13:36:31 [INFO] [CleanerThread_5] - Mulai memproses: file_1.txt
+2025-11-03 13:36:31 [INFO] [CleanerThread_6] - Mulai memproses: file_10.txt
+2025-11-03 13:36:31 [INFO] [CleanerThread_7] - Mulai memproses: file_10_1.txt
+2025-11-03 13:36:31 [INFO] [CleanerThread_8] - Mulai memproses: file_10_2.txt
+2025-11-03 13:36:31 [INFO] [CleanerThread_9] - Mulai memproses: file_10_3.txt
+2025-11-03 13:37:08 [INFO] [CleanerThread_6] - ✅ SUKSES: file_10.txt (Tokens: 13693)
+2025-11-03 13:37:08 [INFO] [CleanerThread_6] - Mulai memproses: file_10_4.txt
+2025-11-03 13:37:44 [INFO] [CleanerThread_9] - ✅ SUKSES: file_10_3.txt (Tokens: 25868)
+2025-11-03 13:37:44 [INFO] [CleanerThread_9] - Mulai memproses: file_10_5.txt
+2025-11-03 13:37:59 [INFO] [CleanerThread_7] - ✅ SUKSES: file_10_1.txt (Tokens: 30208)
+2025-11-03 13:38:00 [INFO] [CleanerThread_7] - Mulai memproses: file_10_6.txt
+2025-11-03 13:38:08 [INFO] [CleanerThread_1] - ✅ SUKSES: E022212006_tesis_28-02-2024_20bab1-2.txt (Tokens: 37119)
+2025-11-03 13:38:08 [INFO] [CleanerThread_1] - Mulai memproses: file_11.txt
+2025-11-03 13:38:08 [INFO] [CleanerThread_5] - ✅ SUKSES: file_1.txt (Tokens: 15113)
+2025-11-03 13:38:08 [INFO] [CleanerThread_5] - Mulai memproses: file_11_1.txt
+2025-11-03 13:38:09 [INFO] [CleanerThread_6] - ✅ SUKSES: file_10_4.txt (Tokens: 21684)
+2025-11-03 13:38:09 [INFO] [CleanerThread_6] - Mulai memproses: file_11_2.txt
+2025-11-03 13:38:46 [INFO] [CleanerThread_7] - ✅ SUKSES: file_10_6.txt (Tokens: 16102)
+2025-11-03 13:38:46 [INFO] [CleanerThread_7] - Mulai memproses: file_11_3.txt
+2025-11-03 13:38:59 [INFO] [CleanerThread_9] - ✅ SUKSES: file_10_5.txt (Tokens: 15353)
+2025-11-03 13:38:59 [INFO] [CleanerThread_9] - Mulai memproses: file_11_4.txt
+2025-11-03 13:39:07 [INFO] [CleanerThread_1] - ✅ SUKSES: file_11.txt (Tokens: 20382)
+2025-11-03 13:39:07 [INFO] [CleanerThread_1] - Mulai memproses: file_11_5.txt
+2025-11-03 13:39:34 [INFO] [CleanerThread_5] - ✅ SUKSES: file_11_1.txt (Tokens: 25628)
+2025-11-03 13:39:34 [INFO] [CleanerThread_5] - Mulai memproses: file_11_6.txt
+2025-11-03 13:39:46 [INFO] [CleanerThread_1] - ✅ SUKSES: file_11_5.txt (Tokens: 18608)
+2025-11-03 13:39:46 [INFO] [CleanerThread_1] - Mulai memproses: file_11_7.txt
+2025-11-03 13:39:51 [INFO] [CleanerThread_3] - ✅ SUKSES: EE185231.txt (Tokens: 19096)
+2025-11-03 13:39:51 [INFO] [CleanerThread_3] - Mulai memproses: file_12.txt
+2025-11-03 13:40:04 [INFO] [CleanerThread_2] - ✅ SUKSES: E022212006_tesis_28-02-2024_20bab1-2_1.txt (Tokens: 70742)
+2025-11-03 13:40:04 [INFO] [CleanerThread_2] - Mulai memproses: file_12_1.txt
+2025-11-03 13:40:06 [INFO] [CleanerThread_9] - ✅ SUKSES: file_11_4.txt (Tokens: 22652)
+2025-11-03 13:40:06 [INFO] [CleanerThread_9] - Mulai memproses: file_12_2.txt
+2025-11-03 13:40:19 [INFO] [CleanerThread_6] - ✅ SUKSES: file_11_2.txt (Tokens: 22315)
+2025-11-03 13:40:19 [INFO] [CleanerThread_6] - Mulai memproses: file_12_3.txt
+2025-11-03 13:40:28 [INFO] [CleanerThread_7] - ✅ SUKSES: file_11_3.txt (Tokens: 39708)
+2025-11-03 13:40:28 [INFO] [CleanerThread_7] - Mulai memproses: file_12_4.txt
+2025-11-03 13:40:33 [INFO] [CleanerThread_3] - ✅ SUKSES: file_12.txt (Tokens: 15714)
+2025-11-03 13:40:33 [INFO] [CleanerThread_3] - Mulai memproses: file_12_5.txt
+2025-11-03 13:40:44 [INFO] [CleanerThread_2] - ✅ SUKSES: file_12_1.txt (Tokens: 16209)
+2025-11-03 13:40:44 [INFO] [CleanerThread_2] - Mulai memproses: file_12_6.txt
+2025-11-03 13:40:52 [INFO] [CleanerThread_1] - ✅ SUKSES: file_11_7.txt (Tokens: 15611)
+2025-11-03 13:40:52 [INFO] [CleanerThread_1] - Mulai memproses: file_13.txt
+2025-11-03 13:41:26 [INFO] [CleanerThread_7] - ✅ SUKSES: file_12_4.txt (Tokens: 21116)
+2025-11-03 13:41:26 [INFO] [CleanerThread_7] - Mulai memproses: file_13_1.txt
+2025-11-03 13:41:26 [INFO] [CleanerThread_6] - ✅ SUKSES: file_12_3.txt (Tokens: 23752)
+2025-11-03 13:41:26 [INFO] [CleanerThread_6] - Mulai memproses: file_13_2.txt
+2025-11-03 13:41:34 [INFO] [CleanerThread_9] - ✅ SUKSES: file_12_2.txt (Tokens: 20638)
+2025-11-03 13:41:34 [INFO] [CleanerThread_9] - Mulai memproses: file_13_3.txt
+2025-11-03 13:41:37 [INFO] [CleanerThread_2] - ✅ SUKSES: file_12_6.txt (Tokens: 20020)
+2025-11-03 13:41:37 [INFO] [CleanerThread_2] - Mulai memproses: file_13_4.txt
+2025-11-03 13:41:40 [INFO] [CleanerThread_1] - ✅ SUKSES: file_13.txt (Tokens: 19636)
+2025-11-03 13:41:40 [INFO] [CleanerThread_1] - Mulai memproses: file_13_5.txt
+2025-11-03 13:41:41 [INFO] [CleanerThread_5] - ✅ SUKSES: file_11_6.txt (Tokens: 20402)
+2025-11-03 13:41:41 [INFO] [CleanerThread_5] - Mulai memproses: file_13_6.txt
+2025-11-03 13:41:46 [INFO] [CleanerThread_3] - ✅ SUKSES: file_12_5.txt (Tokens: 23499)
+2025-11-03 13:41:46 [INFO] [CleanerThread_3] - Mulai memproses: file_13_7.txt
+2025-11-03 13:41:58 [INFO] [CleanerThread_6] - ✅ SUKSES: file_13_2.txt (Tokens: 12489)
+2025-11-03 13:41:58 [INFO] [CleanerThread_6] - Mulai memproses: file_13_8.txt
+2025-11-03 13:41:58 [INFO] [CleanerThread_2] - ✅ SUKSES: file_13_4.txt (Tokens: 13936)
+2025-11-03 13:41:58 [INFO] [CleanerThread_2] - Mulai memproses: file_14.txt
+2025-11-03 13:42:04 [INFO] [CleanerThread_9] - ✅ SUKSES: file_13_3.txt (Tokens: 19613)
+2025-11-03 13:42:04 [INFO] [CleanerThread_9] - Mulai memproses: file_14_1.txt
+2025-11-03 13:42:07 [INFO] [CleanerThread_2] - ✅ SUKSES: file_14.txt (Tokens: 1830)
+2025-11-03 13:42:07 [INFO] [CleanerThread_2] - Mulai memproses: file_14_2.txt
+2025-11-03 13:42:19 [INFO] [CleanerThread_7] - ✅ SUKSES: file_13_1.txt (Tokens: 18269)
+2025-11-03 13:42:22 [INFO] [CleanerThread_0] - ✅ SUKSES: E-Book_20-_20Transformasi_20Teknologi_20Komunikasi.txt (Tokens: 100857)
+2025-11-03 13:42:39 [INFO] [CleanerThread_5] - ✅ SUKSES: file_13_6.txt (Tokens: 17340)
+2025-11-03 13:42:41 [INFO] [CleanerThread_4] - ✅ SUKSES: EE185231_1.txt (Tokens: 24314)
+2025-11-03 13:43:02 [INFO] [CleanerThread_6] - ✅ SUKSES: file_13_8.txt (Tokens: 18383)
+2025-11-03 13:43:25 [INFO] [CleanerThread_3] - ✅ SUKSES: file_13_7.txt (Tokens: 16870)
+2025-11-03 13:43:37 [INFO] [CleanerThread_9] - ✅ SUKSES: file_14_1.txt (Tokens: 29067)
+2025-11-03 13:44:43 [INFO] [CleanerThread_1] - ✅ SUKSES: file_13_5.txt (Tokens: 37625)
+2025-11-03 13:45:44 [INFO] [CleanerThread_8] - ✅ SUKSES: file_10_2.txt (Tokens: 16526)
+2025-11-03 13:47:09 [INFO] [CleanerThread_2] - ✅ SUKSES: file_14_2.txt (Tokens: 47637)
+2025-11-03 13:47:09 [INFO] [MainThread] - --- Chunk selesai dalam 637.53 detik ---
+2025-11-03 13:47:09 [INFO] [MainThread] - Rate limit: Tidur selama 10.0 detik...
+2025-11-03 13:47:52 [INFO] [MainThread] - =============================================
+2025-11-03 13:47:52 [INFO] [MainThread] - ====   Advanced Batch Cleaner (v7-Resume) Dimulai   ====
+2025-11-03 13:47:52 [INFO] [MainThread] - Total token usage (sebelum script ini): 2821582
+2025-11-03 13:47:52 [INFO] [MainThread] - API Key ditemukan dan dikonfigurasi.
+2025-11-03 13:47:52 [INFO] [MainThread] - Ditemukan 82 file yang sudah diproses sebelumnya di 'cleaned_files.log'.
+2025-11-03 13:47:52 [INFO] [MainThread] - Memindai file .txt di: F:\aitf\Tim-1\ub-tim-1\Cleaning Data\Raw Data\Data DTP\Komunikasi digital dan sosial
+2025-11-03 13:47:52 [INFO] [MainThread] - Dilewati (sudah diproses): 0893081d04abfa2f7d89b3e1cddab1f486ce.txt
+2025-11-03 13:47:52 [INFO] [MainThread] - Dilewati (sudah diproses): 15.KOMUNIKASI_20PEMBELAJARAN_20DI_20ERA_20DIGITAL.txt
+2025-11-03 13:47:52 [INFO] [MainThread] - Dilewati (sudah diproses): 1c593da19e33bad41e196c374bfa1e48d886.txt
+2025-11-03 13:47:52 [INFO] [MainThread] - Dilewati (sudah diproses): 214_20240930100349_BAB_202_KONSEP_20DASAR_20KOMUNIKASI_20DIGITAL.txt
+2025-11-03 13:47:52 [INFO] [MainThread] - Dilewati (sudah diproses): 214_20240930100349_BAB_202_KONSEP_20DASAR_20KOMUNIKASI_20DIGITAL_1.txt
+2025-11-03 13:47:52 [INFO] [MainThread] - Dilewati (sudah diproses): 214_20241009060837_Komunikasi_20Digital_203_Bentuk_20Platform_20Digital.txt
+2025-11-03 13:47:52 [INFO] [MainThread] - Dilewati (sudah diproses): 214_20241009060837_Komunikasi_20Digital_203_Bentuk_20Platform_20Digital_1.txt
+2025-11-03 13:47:52 [INFO] [MainThread] - Dilewati (sudah diproses): 218039-dampak-perkembangan-teknologi-komunikasi.txt
+2025-11-03 13:47:52 [INFO] [MainThread] - Dilewati (sudah diproses): 23._20AMANULLAH-22-37.txt
+2025-11-03 13:47:52 [INFO] [MainThread] - Dilewati (sudah diproses): 243161-pola-komunikasi-sosial-pada-masyarakat-p-c521a621.txt
+2025-11-03 13:47:52 [INFO] [MainThread] - Dilewati (sudah diproses): 243161-pola-komunikasi-sosial-pada-masyarakat-p-c521a621_1.txt
+2025-11-03 13:47:52 [INFO] [MainThread] - Dilewati (sudah diproses): 2c801091b5391893d6897559dd3950dfe319.txt
+2025-11-03 13:47:52 [INFO] [MainThread] - Dilewati (sudah diproses): 423848-none-efff5896.txt
+2025-11-03 13:47:52 [INFO] [MainThread] - Dilewati (sudah diproses): 439613-none-8ffdcbf8.txt
+2025-11-03 13:47:52 [INFO] [MainThread] - Dilewati (sudah diproses): 477183-pengaruh-media-sosial-terhadap-anak-dan-1ee958ba.txt
+2025-11-03 13:47:52 [INFO] [MainThread] - Dilewati (sudah diproses): 77415-ID-perkembangan-teknologi-komunikasi-dan-in.txt
+2025-11-03 13:47:52 [INFO] [MainThread] - Dilewati (sudah diproses): 933502316_20bab2.txt
+2025-11-03 13:47:52 [INFO] [MainThread] - Dilewati (sudah diproses): 933502316_20bab2_1.txt
+2025-11-03 13:47:52 [INFO] [MainThread] - Dilewati (sudah diproses): 933515618_bab2.txt
+2025-11-03 13:47:52 [INFO] [MainThread] - Dilewati (sudah diproses): 933515618_bab2_1.txt
+2025-11-03 13:47:52 [INFO] [MainThread] - Dilewati (sudah diproses): Augusto_20Mariano_20Paulistanto_ABSTRAK.txt
+2025-11-03 13:47:52 [INFO] [MainThread] - Dilewati (sudah diproses): Augusto_20Mariano_20Paulistanto_ABSTRAK_1.txt
+2025-11-03 13:47:52 [INFO] [MainThread] - Dilewati (sudah diproses): BAB_201.txt
+2025-11-03 13:47:52 [INFO] [MainThread] - Dilewati (sudah diproses): Bab_202.txt
+2025-11-03 13:47:52 [INFO] [MainThread] - Dilewati (sudah diproses): Bab_202_1.txt
+2025-11-03 13:47:52 [INFO] [MainThread] - Dilewati (sudah diproses): BAB_20II.txt
+2025-11-03 13:47:52 [INFO] [MainThread] - Dilewati (sudah diproses): BAB_20II_1.txt
+2025-11-03 13:47:52 [INFO] [MainThread] - Dilewati (sudah diproses): BAB_20II_2.txt
+2025-11-03 13:47:52 [INFO] [MainThread] - Dilewati (sudah diproses): BAHAN_20AJAR_20KOMSOS_20_28VILYA_20DWI_20AGUSTINI_29.txt
+2025-11-03 13:47:52 [INFO] [MainThread] - Dilewati (sudah diproses): Buku_204_20Komunikasi_20Digital_20dan_20Dinamika_20Budaya_compressed.txt
+2025-11-03 13:47:52 [INFO] [MainThread] - Dilewati (sudah diproses): Buku_204_20_20Komunikasi_20Digital_20dan_20Dinamika_20Budaya_20_281_29.txt
+2025-11-03 13:47:52 [INFO] [MainThread] - Dilewati (sudah diproses): BUKU_20GLOBALISASI_20DAN_20LOKALITAS_20UNTUK_20DICETAK_20_KE_20LPPM_20.txt
+2025-11-03 13:47:52 [INFO] [MainThread] - Dilewati (sudah diproses): Buku_20Komunikasi_20Digital.txt
+2025-11-03 13:47:52 [INFO] [MainThread] - Dilewati (sudah diproses): Buku_20Komunikasi_20Digital_1.txt
+2025-11-03 13:47:52 [INFO] [MainThread] - Dilewati (sudah diproses): COVER.txt
+2025-11-03 13:47:52 [INFO] [MainThread] - Dilewati (sudah diproses): COVER_1.txt
+2025-11-03 13:47:52 [INFO] [MainThread] - Dilewati (sudah diproses): d62e7edc5c593101cdd0fc59c1ab2f093d24.txt
+2025-11-03 13:47:52 [INFO] [MainThread] - Dilewati (sudah diproses): d62e7edc5c593101cdd0fc59c1ab2f093d24_1.txt
+2025-11-03 13:47:52 [INFO] [MainThread] - Dilewati (sudah diproses): DEVA_20NURFAJRIN_11210520000031_20_28SKRIPSI_20FULL_29.txt
+2025-11-03 13:47:52 [INFO] [MainThread] - Dilewati (sudah diproses): DEVA_20NURFAJRIN_11210520000031_20_28SKRIPSI_20FULL_29_1.txt
+2025-11-03 13:47:52 [INFO] [MainThread] - Dilewati (sudah diproses): Digitalisasi_20Komunikasi_20_20Dinamika_20Teori_20dan_20Transformasi_20di_20Era_20Digital.txt
+2025-11-03 13:47:52 [INFO] [MainThread] - Dilewati (sudah diproses): E-Book_20-_20Transformasi_20Teknologi_20Komunikasi.txt
+2025-11-03 13:47:52 [INFO] [MainThread] - Dilewati (sudah diproses): E022181006_tesis__20_20_201-2.txt
+2025-11-03 13:47:52 [INFO] [MainThread] - Dilewati (sudah diproses): E022212006_tesis_28-02-2024_20bab1-2.txt
+2025-11-03 13:47:52 [INFO] [MainThread] - Dilewati (sudah diproses): E022212006_tesis_28-02-2024_20bab1-2_1.txt
+2025-11-03 13:47:52 [INFO] [MainThread] - Dilewati (sudah diproses): EE185231.txt
+2025-11-03 13:47:52 [INFO] [MainThread] - Dilewati (sudah diproses): EE185231_1.txt
+2025-11-03 13:47:52 [INFO] [MainThread] - Dilewati (sudah diproses): file_1.txt
+2025-11-03 13:47:52 [INFO] [MainThread] - Dilewati (sudah diproses): file_10.txt
+2025-11-03 13:47:52 [INFO] [MainThread] - Dilewati (sudah diproses): file_10_1.txt
+2025-11-03 13:47:52 [INFO] [MainThread] - Dilewati (sudah diproses): file_10_2.txt
+2025-11-03 13:47:52 [INFO] [MainThread] - Dilewati (sudah diproses): file_10_3.txt
+2025-11-03 13:47:52 [INFO] [MainThread] - Dilewati (sudah diproses): file_10_4.txt
+2025-11-03 13:47:52 [INFO] [MainThread] - Dilewati (sudah diproses): file_10_5.txt
+2025-11-03 13:47:52 [INFO] [MainThread] - Dilewati (sudah diproses): file_10_6.txt
+2025-11-03 13:47:52 [INFO] [MainThread] - Dilewati (sudah diproses): file_11.txt
+2025-11-03 13:47:52 [INFO] [MainThread] - Dilewati (sudah diproses): file_11_1.txt
+2025-11-03 13:47:52 [INFO] [MainThread] - Dilewati (sudah diproses): file_11_2.txt
+2025-11-03 13:47:52 [INFO] [MainThread] - Dilewati (sudah diproses): file_11_3.txt
+2025-11-03 13:47:52 [INFO] [MainThread] - Dilewati (sudah diproses): file_11_4.txt
+2025-11-03 13:47:52 [INFO] [MainThread] - Dilewati (sudah diproses): file_11_5.txt
+2025-11-03 13:47:52 [INFO] [MainThread] - Dilewati (sudah diproses): file_11_6.txt
+2025-11-03 13:47:52 [INFO] [MainThread] - Dilewati (sudah diproses): file_11_7.txt
+2025-11-03 13:47:52 [INFO] [MainThread] - Dilewati (sudah diproses): file_12.txt
+2025-11-03 13:47:52 [INFO] [MainThread] - Dilewati (sudah diproses): file_12_1.txt
+2025-11-03 13:47:52 [INFO] [MainThread] - Dilewati (sudah diproses): file_12_2.txt
+2025-11-03 13:47:52 [INFO] [MainThread] - Dilewati (sudah diproses): file_12_3.txt
+2025-11-03 13:47:52 [INFO] [MainThread] - Dilewati (sudah diproses): file_12_4.txt
+2025-11-03 13:47:52 [INFO] [MainThread] - Dilewati (sudah diproses): file_12_5.txt
+2025-11-03 13:47:52 [INFO] [MainThread] - Dilewati (sudah diproses): file_12_6.txt
+2025-11-03 13:47:52 [INFO] [MainThread] - Dilewati (sudah diproses): file_13.txt
+2025-11-03 13:47:52 [INFO] [MainThread] - Dilewati (sudah diproses): file_13_1.txt
+2025-11-03 13:47:52 [INFO] [MainThread] - Dilewati (sudah diproses): file_13_2.txt
+2025-11-03 13:47:52 [INFO] [MainThread] - Dilewati (sudah diproses): file_13_3.txt
+2025-11-03 13:47:52 [INFO] [MainThread] - Dilewati (sudah diproses): file_13_4.txt
+2025-11-03 13:47:52 [INFO] [MainThread] - Dilewati (sudah diproses): file_13_5.txt
+2025-11-03 13:47:52 [INFO] [MainThread] - Dilewati (sudah diproses): file_13_6.txt
+2025-11-03 13:47:52 [INFO] [MainThread] - Dilewati (sudah diproses): file_13_7.txt
+2025-11-03 13:47:52 [INFO] [MainThread] - Dilewati (sudah diproses): file_13_8.txt
+2025-11-03 13:47:52 [INFO] [MainThread] - Dilewati (sudah diproses): file_14.txt
+2025-11-03 13:47:52 [INFO] [MainThread] - Dilewati (sudah diproses): file_14_1.txt
+2025-11-03 13:47:52 [INFO] [MainThread] - Dilewati (sudah diproses): file_14_2.txt
+2025-11-03 13:47:52 [INFO] [MainThread] - Ditemukan 203 total file, 121 file BARU untuk diproses.
+2025-11-03 13:47:52 [INFO] [MainThread] - Rate limit diatur ke 40 file per 10.0 detik.
+2025-11-03 13:47:52 [INFO] [MainThread] - --- Memulai Chunk 1/4 (memproses 40 file) ---
+2025-11-03 13:47:52 [INFO] [CleanerThread_0] - Mulai memproses: file_14_3.txt
+2025-11-03 13:47:52 [INFO] [CleanerThread_1] - Mulai memproses: file_14_4.txt
+2025-11-03 13:47:52 [INFO] [CleanerThread_2] - Mulai memproses: file_14_5.txt
+2025-11-03 13:47:52 [INFO] [CleanerThread_3] - Mulai memproses: file_14_6.txt
+2025-11-03 13:47:52 [INFO] [CleanerThread_4] - Mulai memproses: file_14_7.txt
+2025-11-03 13:47:52 [INFO] [CleanerThread_5] - Mulai memproses: file_15.txt
+2025-11-03 13:47:52 [INFO] [CleanerThread_6] - Mulai memproses: file_15_1.txt
+2025-11-03 13:47:52 [INFO] [CleanerThread_7] - Mulai memproses: file_15_2.txt
+2025-11-03 13:47:52 [INFO] [CleanerThread_8] - Mulai memproses: file_15_3.txt
+2025-11-03 13:47:52 [INFO] [CleanerThread_9] - Mulai memproses: file_15_4.txt
+2025-11-03 13:47:52 [INFO] [CleanerThread_10] - Mulai memproses: file_15_5.txt
+2025-11-03 13:47:52 [INFO] [CleanerThread_11] - Mulai memproses: file_16.txt
+2025-11-03 13:47:52 [INFO] [CleanerThread_12] - Mulai memproses: file_16_1.txt
+2025-11-03 13:47:52 [INFO] [CleanerThread_13] - Mulai memproses: file_16_2.txt
+2025-11-03 13:47:52 [INFO] [CleanerThread_14] - Mulai memproses: file_16_3.txt
+2025-11-03 13:47:52 [INFO] [CleanerThread_15] - Mulai memproses: file_16_4.txt
+2025-11-03 13:47:52 [INFO] [CleanerThread_16] - Mulai memproses: file_16_5.txt
+2025-11-03 13:47:52 [INFO] [CleanerThread_17] - Mulai memproses: file_16_6.txt
+2025-11-03 13:47:52 [INFO] [CleanerThread_18] - Mulai memproses: file_17.txt
+2025-11-03 13:47:52 [INFO] [CleanerThread_19] - Mulai memproses: file_17_1.txt
+2025-11-03 13:47:52 [INFO] [CleanerThread_20] - Mulai memproses: file_17_2.txt
+2025-11-03 13:47:52 [INFO] [CleanerThread_21] - Mulai memproses: file_17_3.txt
+2025-11-03 13:47:52 [INFO] [CleanerThread_22] - Mulai memproses: file_17_4.txt
+2025-11-03 13:47:52 [INFO] [CleanerThread_23] - Mulai memproses: file_17_5.txt
+2025-11-03 13:47:52 [INFO] [CleanerThread_24] - Mulai memproses: file_18.txt
+2025-11-03 13:47:52 [INFO] [CleanerThread_25] - Mulai memproses: file_18_1.txt
+2025-11-03 13:47:52 [INFO] [CleanerThread_26] - Mulai memproses: file_18_2.txt
+2025-11-03 13:47:52 [INFO] [CleanerThread_27] - Mulai memproses: file_18_3.txt
+2025-11-03 13:47:52 [INFO] [CleanerThread_28] - Mulai memproses: file_19.txt
+2025-11-03 13:47:52 [INFO] [CleanerThread_29] - Mulai memproses: file_19_1.txt
+2025-11-03 13:47:52 [INFO] [CleanerThread_30] - Mulai memproses: file_19_2.txt
+2025-11-03 13:47:52 [INFO] [CleanerThread_31] - Mulai memproses: file_1_1.txt
+2025-11-03 13:47:52 [INFO] [CleanerThread_32] - Mulai memproses: file_1_2.txt
+2025-11-03 13:47:52 [INFO] [CleanerThread_33] - Mulai memproses: file_1_3.txt
+2025-11-03 13:47:52 [INFO] [CleanerThread_34] - Mulai memproses: file_1_4.txt
+2025-11-03 13:47:52 [INFO] [CleanerThread_35] - Mulai memproses: file_1_5.txt
+2025-11-03 13:47:52 [INFO] [CleanerThread_36] - Mulai memproses: file_2.txt
+2025-11-03 13:47:52 [INFO] [CleanerThread_37] - Mulai memproses: file_22.txt
+2025-11-03 13:47:52 [INFO] [CleanerThread_38] - Mulai memproses: file_23.txt
+2025-11-03 13:47:52 [INFO] [CleanerThread_39] - Mulai memproses: file_24.txt
+2025-11-03 13:48:17 [INFO] [CleanerThread_20] - ✅ SUKSES: file_17_2.txt (Tokens: 15137)
+2025-11-03 13:48:22 [INFO] [CleanerThread_13] - ✅ SUKSES: file_16_2.txt (Tokens: 10595)
+2025-11-03 13:48:24 [INFO] [CleanerThread_15] - ✅ SUKSES: file_16_4.txt (Tokens: 21155)
+2025-11-03 13:48:24 [INFO] [CleanerThread_17] - ✅ SUKSES: file_16_6.txt (Tokens: 11302)
+2025-11-03 13:48:28 [INFO] [CleanerThread_28] - ✅ SUKSES: file_19.txt (Tokens: 11321)
+2025-11-03 13:48:31 [INFO] [CleanerThread_33] - ✅ SUKSES: file_1_3.txt (Tokens: 14516)
+2025-11-03 13:48:35 [INFO] [CleanerThread_31] - ✅ SUKSES: file_1_1.txt (Tokens: 16473)
+2025-11-03 13:48:36 [INFO] [CleanerThread_24] - ✅ SUKSES: file_18.txt (Tokens: 17327)
+2025-11-03 13:48:40 [INFO] [CleanerThread_36] - ✅ SUKSES: file_2.txt (Tokens: 18870)
+2025-11-03 13:48:41 [INFO] [CleanerThread_30] - ✅ SUKSES: file_19_2.txt (Tokens: 16738)
+2025-11-03 13:48:42 [INFO] [CleanerThread_5] - ✅ SUKSES: file_15.txt (Tokens: 18711)
+2025-11-03 13:48:44 [INFO] [CleanerThread_26] - ✅ SUKSES: file_18_2.txt (Tokens: 18419)
+2025-11-03 13:48:44 [INFO] [CleanerThread_29] - ✅ SUKSES: file_19_1.txt (Tokens: 18103)
+2025-11-03 13:48:46 [INFO] [CleanerThread_32] - ✅ SUKSES: file_1_2.txt (Tokens: 23925)
+2025-11-03 13:48:53 [INFO] [CleanerThread_27] - ✅ SUKSES: file_18_3.txt (Tokens: 22921)
+2025-11-03 13:48:57 [INFO] [CleanerThread_25] - ✅ SUKSES: file_18_1.txt (Tokens: 22358)
+2025-11-03 13:49:00 [INFO] [CleanerThread_39] - ✅ SUKSES: file_24.txt (Tokens: 20945)
+2025-11-03 13:49:01 [INFO] [CleanerThread_4] - ✅ SUKSES: file_14_7.txt (Tokens: 19684)
+2025-11-03 13:49:01 [INFO] [CleanerThread_1] - ✅ SUKSES: file_14_4.txt (Tokens: 22940)
+2025-11-03 13:49:03 [INFO] [CleanerThread_19] - ✅ SUKSES: file_17_1.txt (Tokens: 22858)
+2025-11-03 13:49:06 [INFO] [CleanerThread_22] - ✅ SUKSES: file_17_4.txt (Tokens: 31628)
+2025-11-03 13:49:07 [INFO] [CleanerThread_38] - ✅ SUKSES: file_23.txt (Tokens: 24672)
+2025-11-03 13:49:16 [INFO] [CleanerThread_8] - ✅ SUKSES: file_15_3.txt (Tokens: 26969)
+2025-11-03 13:49:16 [INFO] [CleanerThread_37] - ✅ SUKSES: file_22.txt (Tokens: 26650)
+2025-11-03 13:49:18 [INFO] [CleanerThread_12] - ✅ SUKSES: file_16_1.txt (Tokens: 32136)
+2025-11-03 13:49:20 [INFO] [CleanerThread_2] - ✅ SUKSES: file_14_5.txt (Tokens: 30776)
+2025-11-03 13:49:22 [INFO] [CleanerThread_7] - ✅ SUKSES: file_15_2.txt (Tokens: 30828)
+2025-11-03 13:49:23 [INFO] [CleanerThread_21] - ✅ SUKSES: file_17_3.txt (Tokens: 27546)
+2025-11-03 13:49:23 [INFO] [CleanerThread_3] - ✅ SUKSES: file_14_6.txt (Tokens: 15243)
+2025-11-03 13:49:34 [INFO] [CleanerThread_16] - ✅ SUKSES: file_16_5.txt (Tokens: 32276)
+2025-11-03 13:49:39 [INFO] [CleanerThread_23] - ✅ SUKSES: file_17_5.txt (Tokens: 34648)
+2025-11-03 13:49:52 [INFO] [CleanerThread_11] - ✅ SUKSES: file_16.txt (Tokens: 35898)
+2025-11-03 13:50:01 [INFO] [CleanerThread_0] - ✅ SUKSES: file_14_3.txt (Tokens: 21183)
+2025-11-03 13:50:04 [INFO] [CleanerThread_10] - ✅ SUKSES: file_15_5.txt (Tokens: 30572)
+2025-11-03 13:50:43 [INFO] [CleanerThread_6] - ✅ SUKSES: file_15_1.txt (Tokens: 16129)
+2025-11-03 13:50:46 [INFO] [CleanerThread_18] - ✅ SUKSES: file_17.txt (Tokens: 39060)
+2025-11-03 13:52:30 [INFO] [CleanerThread_35] - ✅ SUKSES: file_1_5.txt (Tokens: 97018)
+2025-11-03 13:53:08 [INFO] [CleanerThread_34] - ✅ SUKSES: file_1_4.txt (Tokens: 24214)
+2025-11-03 13:54:02 [INFO] [CleanerThread_9] - ✅ SUKSES: file_15_4.txt (Tokens: 30621)
+2025-11-03 13:54:19 [INFO] [CleanerThread_14] - ✅ SUKSES: file_16_3.txt (Tokens: 19723)
+2025-11-03 13:54:19 [INFO] [MainThread] - --- Chunk selesai dalam 386.32 detik ---
+2025-11-03 13:54:19 [INFO] [MainThread] - Rate limit: Tidur selama 10.0 detik...
+2025-11-03 13:54:29 [INFO] [MainThread] - --- Memulai Chunk 2/4 (memproses 40 file) ---
+2025-11-03 13:54:29 [INFO] [CleanerThread_20] - Mulai memproses: file_25.txt
+2025-11-03 13:54:29 [INFO] [CleanerThread_15] - Mulai memproses: file_26.txt
+2025-11-03 13:54:29 [INFO] [CleanerThread_28] - Mulai memproses: file_26_1.txt
+2025-11-03 13:54:29 [INFO] [CleanerThread_31] - Mulai memproses: file_27.txt
+2025-11-03 13:54:29 [INFO] [CleanerThread_36] - Mulai memproses: file_27_1.txt
+2025-11-03 13:54:29 [INFO] [CleanerThread_5] - Mulai memproses: file_28.txt
+2025-11-03 13:54:29 [INFO] [CleanerThread_29] - Mulai memproses: file_29.txt
+2025-11-03 13:54:29 [INFO] [CleanerThread_27] - Mulai memproses: file_2_1.txt
+2025-11-03 13:54:29 [INFO] [CleanerThread_39] - Mulai memproses: file_2_2.txt
+2025-11-03 13:54:29 [INFO] [CleanerThread_1] - Mulai memproses: file_3.txt
+2025-11-03 13:54:29 [INFO] [CleanerThread_22] - Mulai memproses: file_30.txt
+2025-11-03 13:54:29 [INFO] [CleanerThread_8] - Mulai memproses: file_31.txt
+2025-11-03 13:54:29 [INFO] [CleanerThread_12] - Mulai memproses: file_32.txt
+2025-11-03 13:54:29 [INFO] [CleanerThread_7] - Mulai memproses: file_33.txt
+2025-11-03 13:54:29 [INFO] [CleanerThread_3] - Mulai memproses: file_34.txt
+2025-11-03 13:54:29 [INFO] [CleanerThread_23] - Mulai memproses: file_3_1.txt
+2025-11-03 13:54:29 [INFO] [CleanerThread_0] - Mulai memproses: file_3_2.txt
+2025-11-03 13:54:29 [INFO] [CleanerThread_6] - Mulai memproses: file_3_3.txt
+2025-11-03 13:54:29 [INFO] [CleanerThread_35] - Mulai memproses: file_4.txt
+2025-11-03 13:54:29 [INFO] [CleanerThread_9] - Mulai memproses: file_4_1.txt
+2025-11-03 13:54:29 [INFO] [CleanerThread_13] - Mulai memproses: file_4_10.txt
+2025-11-03 13:54:29 [INFO] [CleanerThread_33] - Mulai memproses: file_4_2.txt
+2025-11-03 13:54:29 [INFO] [CleanerThread_30] - Mulai memproses: file_4_3.txt
+2025-11-03 13:54:29 [INFO] [CleanerThread_32] - Mulai memproses: file_4_4.txt
+2025-11-03 13:54:29 [INFO] [CleanerThread_4] - Mulai memproses: file_4_5.txt
+2025-11-03 13:54:29 [INFO] [CleanerThread_38] - Mulai memproses: file_4_6.txt
+2025-11-03 13:54:29 [INFO] [CleanerThread_2] - Mulai memproses: file_4_7.txt
+2025-11-03 13:54:29 [INFO] [CleanerThread_16] - Mulai memproses: file_4_8.txt
+2025-11-03 13:54:29 [INFO] [CleanerThread_10] - Mulai memproses: file_4_9.txt
+2025-11-03 13:54:29 [INFO] [CleanerThread_34] - Mulai memproses: file_5.txt
+2025-11-03 13:54:29 [INFO] [CleanerThread_17] - Mulai memproses: file_5_1.txt
+2025-11-03 13:54:29 [INFO] [CleanerThread_26] - Mulai memproses: file_5_2.txt
+2025-11-03 13:54:29 [INFO] [CleanerThread_19] - Mulai memproses: file_5_3.txt
+2025-11-03 13:54:29 [INFO] [CleanerThread_37] - Mulai memproses: file_5_4.txt
+2025-11-03 13:54:29 [INFO] [CleanerThread_21] - Mulai memproses: file_5_5.txt
+2025-11-03 13:54:29 [INFO] [CleanerThread_18] - Mulai memproses: file_5_6.txt
+2025-11-03 13:54:29 [INFO] [CleanerThread_24] - Mulai memproses: file_5_7.txt
+2025-11-03 13:54:29 [INFO] [CleanerThread_11] - Mulai memproses: file_5_8.txt
+2025-11-03 13:54:29 [INFO] [CleanerThread_25] - Mulai memproses: file_6.txt
+2025-11-03 13:54:29 [INFO] [CleanerThread_14] - Mulai memproses: file_6_1.txt
+2025-11-03 13:54:41 [INFO] [CleanerThread_28] - ✅ SUKSES: file_26_1.txt (Tokens: 3581)
+2025-11-03 13:54:42 [INFO] [CleanerThread_7] - ✅ SUKSES: file_33.txt (Tokens: 3496)
+2025-11-03 13:54:49 [INFO] [CleanerThread_33] - ✅ SUKSES: file_4_2.txt (Tokens: 13710)
+2025-11-03 13:54:54 [INFO] [CleanerThread_23] - ✅ SUKSES: file_3_1.txt (Tokens: 12713)
+2025-11-03 13:54:56 [INFO] [CleanerThread_32] - ✅ SUKSES: file_4_4.txt (Tokens: 10515)
+2025-11-03 13:55:04 [INFO] [CleanerThread_31] - ✅ SUKSES: file_27.txt (Tokens: 22231)
+2025-11-03 13:55:10 [INFO] [CleanerThread_38] - ✅ SUKSES: file_4_6.txt (Tokens: 12758)
+2025-11-03 13:55:12 [INFO] [CleanerThread_16] - ✅ SUKSES: file_4_8.txt (Tokens: 14255)
+2025-11-03 13:55:12 [INFO] [CleanerThread_22] - ✅ SUKSES: file_30.txt (Tokens: 16095)
+2025-11-03 13:55:14 [INFO] [CleanerThread_24] - ✅ SUKSES: file_5_7.txt (Tokens: 15108)
+2025-11-03 13:55:14 [INFO] [CleanerThread_11] - ✅ SUKSES: file_5_8.txt (Tokens: 17105)
+2025-11-03 13:55:15 [INFO] [CleanerThread_13] - ✅ SUKSES: file_4_10.txt (Tokens: 14570)
+2025-11-03 13:55:27 [INFO] [CleanerThread_29] - ✅ SUKSES: file_29.txt (Tokens: 18728)
+2025-11-03 13:55:29 [INFO] [CleanerThread_10] - ✅ SUKSES: file_4_9.txt (Tokens: 20757)
+2025-11-03 13:55:29 [INFO] [CleanerThread_4] - ✅ SUKSES: file_4_5.txt (Tokens: 21396)
+2025-11-03 13:55:31 [INFO] [CleanerThread_19] - ✅ SUKSES: file_5_3.txt (Tokens: 19522)
+2025-11-03 13:55:32 [INFO] [CleanerThread_8] - ✅ SUKSES: file_31.txt (Tokens: 20031)
+2025-11-03 13:55:33 [INFO] [CleanerThread_15] - ✅ SUKSES: file_26.txt (Tokens: 24193)
+2025-11-03 13:55:33 [INFO] [CleanerThread_6] - ✅ SUKSES: file_3_3.txt (Tokens: 23479)
+2025-11-03 13:55:34 [INFO] [CleanerThread_3] - ✅ SUKSES: file_34.txt (Tokens: 20790)
+2025-11-03 13:55:35 [INFO] [CleanerThread_26] - ✅ SUKSES: file_5_2.txt (Tokens: 20499)
+2025-11-03 13:55:38 [INFO] [CleanerThread_1] - ✅ SUKSES: file_3.txt (Tokens: 21273)
+2025-11-03 13:55:39 [INFO] [CleanerThread_25] - ✅ SUKSES: file_6.txt (Tokens: 24464)
+2025-11-03 13:55:39 [INFO] [CleanerThread_21] - ✅ SUKSES: file_5_5.txt (Tokens: 21423)
+2025-11-03 13:55:44 [INFO] [CleanerThread_9] - ✅ SUKSES: file_4_1.txt (Tokens: 26277)
+2025-11-03 13:55:45 [INFO] [CleanerThread_5] - ✅ SUKSES: file_28.txt (Tokens: 28491)
+2025-11-03 13:55:53 [INFO] [CleanerThread_12] - ✅ SUKSES: file_32.txt (Tokens: 17028)
+2025-11-03 13:55:58 [INFO] [CleanerThread_39] - ✅ SUKSES: file_2_2.txt (Tokens: 29715)
+2025-11-03 13:55:58 [INFO] [CleanerThread_34] - ✅ SUKSES: file_5.txt (Tokens: 11956)
+2025-11-03 13:56:02 [INFO] [CleanerThread_36] - ✅ SUKSES: file_27_1.txt (Tokens: 32441)
+2025-11-03 13:56:18 [INFO] [CleanerThread_14] - ✅ SUKSES: file_6_1.txt (Tokens: 21750)
+2025-11-03 13:56:23 [INFO] [CleanerThread_18] - ✅ SUKSES: file_5_6.txt (Tokens: 23277)
+2025-11-03 13:56:23 [INFO] [CleanerThread_2] - ✅ SUKSES: file_4_7.txt (Tokens: 37102)
+2025-11-03 13:56:35 [INFO] [CleanerThread_0] - ✅ SUKSES: file_3_2.txt (Tokens: 13438)
+2025-11-03 13:57:11 [INFO] [CleanerThread_35] - ✅ SUKSES: file_4.txt (Tokens: 16428)
+2025-11-03 13:57:11 [INFO] [CleanerThread_37] - ✅ SUKSES: file_5_4.txt (Tokens: 34499)
+2025-11-03 13:57:23 [INFO] [CleanerThread_17] - ✅ SUKSES: file_5_1.txt (Tokens: 20279)
+2025-11-03 13:57:41 [INFO] [CleanerThread_30] - ✅ SUKSES: file_4_3.txt (Tokens: 28015)
+2025-11-03 13:57:41 [INFO] [CleanerThread_27] - ✅ SUKSES: file_2_1.txt (Tokens: 28369)
+2025-11-03 13:59:27 [INFO] [CleanerThread_20] - ✅ SUKSES: file_25.txt (Tokens: 53630)
+2025-11-03 13:59:27 [INFO] [MainThread] - --- Chunk selesai dalam 298.90 detik ---
+2025-11-03 13:59:27 [INFO] [MainThread] - Rate limit: Tidur selama 10.0 detik...
+2025-11-03 13:59:37 [INFO] [MainThread] - --- Memulai Chunk 3/4 (memproses 40 file) ---
+2025-11-03 13:59:37 [INFO] [CleanerThread_28] - Mulai memproses: file_6_2.txt
+2025-11-03 13:59:37 [INFO] [CleanerThread_33] - Mulai memproses: file_6_3.txt
+2025-11-03 13:59:37 [INFO] [CleanerThread_32] - Mulai memproses: file_6_4.txt
+2025-11-03 13:59:37 [INFO] [CleanerThread_38] - Mulai memproses: file_6_5.txt
+2025-11-03 13:59:37 [INFO] [CleanerThread_22] - Mulai memproses: file_6_6.txt
+2025-11-03 13:59:37 [INFO] [CleanerThread_11] - Mulai memproses: file_6_7.txt
+2025-11-03 13:59:37 [INFO] [CleanerThread_29] - Mulai memproses: file_7.txt
+2025-11-03 13:59:37 [INFO] [CleanerThread_4] - Mulai memproses: file_7_1.txt
+2025-11-03 13:59:37 [INFO] [CleanerThread_8] - Mulai memproses: file_7_2.txt
+2025-11-03 13:59:37 [INFO] [CleanerThread_6] - Mulai memproses: file_7_3.txt
+2025-11-03 13:59:37 [INFO] [CleanerThread_26] - Mulai memproses: file_7_4.txt
+2025-11-03 13:59:37 [INFO] [CleanerThread_25] - Mulai memproses: file_7_5.txt
+2025-11-03 13:59:37 [INFO] [CleanerThread_9] - Mulai memproses: file_7_6.txt
+2025-11-03 13:59:37 [INFO] [CleanerThread_12] - Mulai memproses: file_7_7.txt
+2025-11-03 13:59:37 [INFO] [CleanerThread_34] - Mulai memproses: file_7_8.txt
+2025-11-03 13:59:37 [INFO] [CleanerThread_14] - Mulai memproses: file_7_9.txt
+2025-11-03 13:59:37 [INFO] [CleanerThread_2] - Mulai memproses: file_8.txt
+2025-11-03 13:59:37 [INFO] [CleanerThread_0] - Mulai memproses: file_8_1.txt
+2025-11-03 13:59:37 [INFO] [CleanerThread_37] - Mulai memproses: file_8_2.txt
+2025-11-03 13:59:37 [INFO] [CleanerThread_30] - Mulai memproses: file_8_3.txt
+2025-11-03 13:59:37 [INFO] [CleanerThread_20] - Mulai memproses: file_8_4.txt
+2025-11-03 13:59:37 [INFO] [CleanerThread_23] - Mulai memproses: file_8_5.txt
+2025-11-03 13:59:37 [INFO] [CleanerThread_16] - Mulai memproses: file_8_6.txt
+2025-11-03 13:59:37 [INFO] [CleanerThread_13] - Mulai memproses: file_8_7.txt
+2025-11-03 13:59:37 [INFO] [CleanerThread_19] - Mulai memproses: file_8_8.txt
+2025-11-03 13:59:37 [INFO] [CleanerThread_3] - Mulai memproses: file_9.txt
+2025-11-03 13:59:37 [INFO] [CleanerThread_21] - Mulai memproses: file_9_1.txt
+2025-11-03 13:59:37 [INFO] [CleanerThread_39] - Mulai memproses: file_9_2.txt
+2025-11-03 13:59:37 [INFO] [CleanerThread_18] - Mulai memproses: file_9_3.txt
+2025-11-03 13:59:37 [INFO] [CleanerThread_17] - Mulai memproses: file_9_4.txt
+2025-11-03 13:59:37 [INFO] [CleanerThread_7] - Mulai memproses: file_9_5.txt
+2025-11-03 13:59:37 [INFO] [CleanerThread_24] - Mulai memproses: file_9_6.txt
+2025-11-03 13:59:37 [INFO] [CleanerThread_15] - Mulai memproses: KOMUNIKASI_20SOSIAL_20DAN_20PEMBANGUNAN.txt
+2025-11-03 13:59:37 [INFO] [CleanerThread_5] - Mulai memproses: KOMUNIKASI_20SOSIAL_20DAN_20PEMBANGUNAN_1.txt
+2025-11-03 13:59:37 [INFO] [CleanerThread_35] - Mulai memproses: modul_20KOMSOS_20vilya-_20titin.txt
+2025-11-03 13:59:37 [INFO] [CleanerThread_31] - Mulai memproses: modul_20KOMSOS_20vilya-_20titin_1.txt
+2025-11-03 13:59:37 [INFO] [CleanerThread_1] - Mulai memproses: pengaruh-literasi-digital-terhadap-perilaku-penyebaran-berita-hoax-di-kalangan-gen-z-pengguna-tiktok-di-dki-jakarta-dalam-bentuk-buku-karya-ilmiah.txt
+2025-11-03 13:59:37 [INFO] [CleanerThread_27] - Mulai memproses: PERAN_20KOMUNIKASI_20DIGITAL_20DALAM_20GERAKAN_20SOSIAL_20KESEHATAN_20LINGKUNGAN_20STUDI_20KASUS_20SERLOK_20BANTARAN_20CIKAPUNDUNG.txt
+2025-11-03 13:59:37 [INFO] [CleanerThread_36] - Mulai memproses: Perubahan_20Struktur_20Sosial_20Akibat_20Perkembangan_20Teknologi_20Komunikasi.txt
+2025-11-03 13:59:37 [INFO] [CleanerThread_10] - Mulai memproses: seribukuliterasidigital-kajiandampakmediasosialbagianakdanremaja-puskakomui-180201035158.txt
+2025-11-03 13:59:43 [INFO] [CleanerThread_4] - ✅ SUKSES: file_7_1.txt (Tokens: 1504)
+2025-11-03 13:59:52 [INFO] [CleanerThread_25] - ✅ SUKSES: file_7_5.txt (Tokens: 12240)
+2025-11-03 13:59:57 [INFO] [CleanerThread_30] - ✅ SUKSES: file_8_3.txt (Tokens: 9958)
+2025-11-03 14:00:12 [INFO] [CleanerThread_16] - ✅ SUKSES: file_8_6.txt (Tokens: 13218)
+2025-11-03 14:00:13 [INFO] [CleanerThread_21] - ✅ SUKSES: file_9_1.txt (Tokens: 13158)
+2025-11-03 14:00:19 [INFO] [CleanerThread_14] - ✅ SUKSES: file_7_9.txt (Tokens: 14740)
+2025-11-03 14:00:20 [INFO] [CleanerThread_12] - ✅ SUKSES: file_7_7.txt (Tokens: 13612)
+2025-11-03 14:00:22 [INFO] [CleanerThread_28] - ✅ SUKSES: file_6_2.txt (Tokens: 13538)
+2025-11-03 14:00:24 [INFO] [CleanerThread_17] - ✅ SUKSES: file_9_4.txt (Tokens: 17966)
+2025-11-03 14:00:31 [INFO] [CleanerThread_37] - ✅ SUKSES: file_8_2.txt (Tokens: 18571)
+2025-11-03 14:00:35 [INFO] [CleanerThread_20] - ✅ SUKSES: file_8_4.txt (Tokens: 14225)
+2025-11-03 14:00:36 [INFO] [CleanerThread_9] - ✅ SUKSES: file_7_6.txt (Tokens: 26579)
+2025-11-03 14:00:38 [INFO] [CleanerThread_24] - ✅ SUKSES: file_9_6.txt (Tokens: 19582)
+2025-11-03 14:00:38 [INFO] [CleanerThread_27] - ✅ SUKSES: PERAN_20KOMUNIKASI_20DIGITAL_20DALAM_20GERAKAN_20SOSIAL_20KESEHATAN_20LINGKUNGAN_20STUDI_20KASUS_20SERLOK_20BANTARAN_20CIKAPUNDUNG.txt (Tokens: 23200)
+2025-11-03 14:00:43 [INFO] [CleanerThread_29] - ✅ SUKSES: file_7.txt (Tokens: 21700)
+2025-11-03 14:00:43 [INFO] [CleanerThread_0] - ✅ SUKSES: file_8_1.txt (Tokens: 24299)
+2025-11-03 14:00:44 [INFO] [CleanerThread_1] - ✅ SUKSES: pengaruh-literasi-digital-terhadap-perilaku-penyebaran-berita-hoax-di-kalangan-gen-z-pengguna-tiktok-di-dki-jakarta-dalam-bentuk-buku-karya-ilmiah.txt (Tokens: 24075)
+2025-11-03 14:00:48 [INFO] [CleanerThread_3] - ✅ SUKSES: file_9.txt (Tokens: 26976)
+2025-11-03 14:00:54 [INFO] [CleanerThread_6] - ✅ SUKSES: file_7_3.txt (Tokens: 25759)
+2025-11-03 14:00:58 [INFO] [CleanerThread_18] - ✅ SUKSES: file_9_3.txt (Tokens: 24385)
+2025-11-03 14:00:59 [INFO] [CleanerThread_33] - ✅ SUKSES: file_6_3.txt (Tokens: 28485)
+2025-11-03 14:01:01 [INFO] [CleanerThread_39] - ✅ SUKSES: file_9_2.txt (Tokens: 33501)
+2025-11-03 14:01:06 [INFO] [CleanerThread_10] - ✅ SUKSES: seribukuliterasidigital-kajiandampakmediasosialbagianakdanremaja-puskakomui-180201035158.txt (Tokens: 53121)
+2025-11-03 14:01:08 [INFO] [CleanerThread_11] - ✅ SUKSES: file_6_7.txt (Tokens: 32983)
+2025-11-03 14:01:10 [INFO] [CleanerThread_38] - ✅ SUKSES: file_6_5.txt (Tokens: 36393)
+2025-11-03 14:01:10 [INFO] [CleanerThread_26] - ✅ SUKSES: file_7_4.txt (Tokens: 28665)
+2025-11-03 14:01:23 [INFO] [CleanerThread_36] - ✅ SUKSES: Perubahan_20Struktur_20Sosial_20Akibat_20Perkembangan_20Teknologi_20Komunikasi.txt (Tokens: 36132)
+2025-11-03 14:01:49 [INFO] [CleanerThread_8] - ✅ SUKSES: file_7_2.txt (Tokens: 22898)
+2025-11-03 14:01:56 [INFO] [CleanerThread_13] - ✅ SUKSES: file_8_7.txt (Tokens: 19845)
+2025-11-03 14:02:04 [INFO] [CleanerThread_32] - ✅ SUKSES: file_6_4.txt (Tokens: 29292)
+2025-11-03 14:02:30 [INFO] [CleanerThread_31] - ✅ SUKSES: modul_20KOMSOS_20vilya-_20titin_1.txt (Tokens: 65733)
+2025-11-03 14:03:09 [INFO] [CleanerThread_19] - ✅ SUKSES: file_8_8.txt (Tokens: 12513)
+2025-11-03 14:03:47 [INFO] [CleanerThread_34] - ✅ SUKSES: file_7_8.txt (Tokens: 26014)
+2025-11-03 14:03:54 [INFO] [CleanerThread_22] - ✅ SUKSES: file_6_6.txt (Tokens: 27017)
+2025-11-03 14:03:54 [INFO] [CleanerThread_2] - ✅ SUKSES: file_8.txt (Tokens: 33971)
+2025-11-03 14:03:55 [INFO] [CleanerThread_23] - ✅ SUKSES: file_8_5.txt (Tokens: 32381)
+2025-11-03 14:04:09 [INFO] [CleanerThread_35] - ✅ SUKSES: modul_20KOMSOS_20vilya-_20titin.txt (Tokens: 66048)
+2025-11-03 14:05:35 [INFO] [CleanerThread_7] - ✅ SUKSES: file_9_5.txt (Tokens: 36181)
+2025-11-03 14:05:53 [INFO] [CleanerThread_15] - ✅ SUKSES: KOMUNIKASI_20SOSIAL_20DAN_20PEMBANGUNAN.txt (Tokens: 83707)
+2025-11-03 14:05:55 [INFO] [CleanerThread_5] - ✅ SUKSES: KOMUNIKASI_20SOSIAL_20DAN_20PEMBANGUNAN_1.txt (Tokens: 78922)
+2025-11-03 14:05:55 [INFO] [MainThread] - --- Chunk selesai dalam 377.11 detik ---
+2025-11-03 14:05:55 [INFO] [MainThread] - Rate limit: Tidur selama 10.0 detik...
+2025-11-03 14:06:05 [INFO] [MainThread] - --- Memulai Chunk 4/4 (memproses 1 file) ---
+2025-11-03 14:06:05 [INFO] [CleanerThread_4] - Mulai memproses: UEU-Article-37315-5_1116.txt
+2025-11-03 14:06:41 [INFO] [CleanerThread_4] - ✅ SUKSES: UEU-Article-37315-5_1116.txt (Tokens: 9394)
+2025-11-03 14:06:41 [INFO] [MainThread] - --- Chunk selesai dalam 36.86 detik ---
+2025-11-03 14:06:41 [INFO] [MainThread] - ============================================
+2025-11-03 14:06:41 [INFO] [MainThread] - ✅ SEMUA PEKERJAAN SELESAI!
+2025-11-03 14:06:41 [INFO] [MainThread] - Token digunakan sesi ini: 2979956
+2025-11-03 14:06:41 [INFO] [MainThread] - TOTAL TOKEN (terlacak di file): 5801538
+2025-11-03 14:06:41 [INFO] [MainThread] - Total waktu eksekusi: 1129.22 detik
+2025-11-03 14:06:41 [INFO] [MainThread] - Hasil disimpan di: F:\aitf\Tim-1\ub-tim-1\Cleaning Data\Cleaned_Data_v7
+2025-11-03 14:06:41 [INFO] [MainThread] - Log lengkap disimpan di: processing.log
+2025-11-03 14:06:41 [INFO] [MainThread] - DAFTAR FILE SUKSES disimpan di: cleaned_files.log
+2025-11-03 14:06:41 [INFO] [MainThread] - ============================================
